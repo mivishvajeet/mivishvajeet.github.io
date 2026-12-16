@@ -1,3 +1,4 @@
+# Rebuilds the user site from the latest main branch of personal_archive.
 name: Deploy personal website to GitHub Pages
 
 on:
