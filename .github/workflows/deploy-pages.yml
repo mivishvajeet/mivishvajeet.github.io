@@ -19,17 +19,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout deployment repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Checkout portfolio source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           repository: mivishvajeet/personal_archive
           ref: main
           path: source
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
           node-version: 22
 
